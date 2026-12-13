@@ -12,7 +12,7 @@
 [![Privacy First](https://img.shields.io/badge/Privacy-Local_Redaction_First-E9A33B?style=flat-square)](skills/lamplit-exam-review/scripts/privacy_audit.py)
 [![Single & Multi Model](https://img.shields.io/badge/Mode-Single_Model_%26_Multi_Agent-2855A0?style=flat-square)](skills/lamplit-exam-review/references/02-blind-review-protocol.md)
 
-[中文文档](README.md) · [English](README_EN.md) · [安装与六端兼容](docs/compatibility.md) · [核心 Skill 入口](skills/lamplit-exam-review/SKILL.md)
+[中文文档](README.md) · [English](README_EN.md) · [一句话让 AI 自动安装](#一句话让你的-ai-自动安装) · [六端兼容](docs/compatibility.md) · [核心 Skill 入口](skills/lamplit-exam-review/SKILL.md)
 
 </div>
 
@@ -134,18 +134,29 @@
 
 ## 快速安装与工程工具链
 
-### 1. 安装 Skill（兼容主流 AI Agent 宿主）
+### 一句话让你的 AI 自动安装
 
-将 `skills/lamplit-exam-review/` 目录复制到你所用工具的 Skills 目录即可（详尽的六端安装与无工具降级说明见 [docs/compatibility.md](docs/compatibility.md)）：
+如果你是家长、老师或学生，**不需要懂命令行**——只要把下面这句话直接复制发给你的 AI Agent（支持 Antigravity、Codex、Claude Code、Cursor、Pi、Z Code、OpenCode 等），它就会自动帮你装好：
+
+```text
+请帮我从 https://github.com/ft54482/lamplit-exam-review 安装 lamplit-exam-review（灯下看卷）这个 Skill：将仓库中的 skills/lamplit-exam-review 安装到你当前环境的 skills 目录里，按需检查 python 的 pymupdf 与 pillow 依赖，装完后先告诉我如何本地脱敏并把第一道题发给你。
+```
+
+> 装好之后，发一句「**用灯下看卷帮我看看这份试卷**」即可自动唤醒五位虚拟老师按盲审协议开始复盘。
+
+### 1. 命令行或手动安装（开发者 / 进阶用户）
+
+也可以用开放 Skills CLI 一键安装，或手动将 `skills/lamplit-exam-review/` 复制到你所用工具的 Skills 目录（详尽的六端安装与无工具降级说明见 [docs/compatibility.md](docs/compatibility.md)）：
 
 ```bash
-# 克隆仓库
-git clone https://github.com/ft54482/lamplit-exam-review.git
+# 方式 A：通过 Skills CLI 一键安装
+npx skills add ft54482/lamplit-exam-review
 
-# 方式 A：项目级使用（推荐，适用于 Antigravity / Codex / Claude Code / Cursor 等）
+# 方式 B：克隆仓库并安装到项目级（适用于 Antigravity / Codex / Claude Code / Cursor 等）
+git clone https://github.com/ft54482/lamplit-exam-review.git
 cp -r lamplit-exam-review/skills/lamplit-exam-review .agents/skills/
 
-# 方式 B：直接作为用户级全局 Skill 安装（按所用客户端目录放置）
+# 方式 C：安装为用户级全局 Skill（按所用客户端目录放置）
 # 例如：~/.claude/skills/ 或 ~/.gemini/config/skills/ 或 ~/.codex/skills/
 ```
 

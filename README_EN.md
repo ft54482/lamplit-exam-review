@@ -31,7 +31,21 @@ Lamplit Exam Review enforces two simultaneous promises: **epistemic rigor** and 
 
 ## Quick Start
 
+### Option 1: One-Sentence Auto-Install via Your AI Agent (No CLI Needed)
+
+Copy and paste this sentence directly to your AI Agent (Antigravity, Codex, Claude Code, Cursor, Pi, Z Code, OpenCode, etc.):
+
+```text
+Please install the `lamplit-exam-review` skill from https://github.com/ft54482/lamplit-exam-review into your active skills directory (copy `skills/lamplit-exam-review`), check optional Python dependencies (`pymupdf`, `pillow`) if needed, and let me know how to redact and share my first exam question once ready.
+```
+
+### Option 2: CLI or Manual Install
+
 ```bash
+# Via open Skills CLI
+npx skills add ft54482/lamplit-exam-review
+
+# Or clone manually into your project's skills directory
 git clone https://github.com/ft54482/lamplit-exam-review.git
 cp -r lamplit-exam-review/skills/lamplit-exam-review .agents/skills/
 
