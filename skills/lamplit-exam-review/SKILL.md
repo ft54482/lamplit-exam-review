@@ -1,6 +1,6 @@
 ---
 name: lamplit-exam-review
-description: 灯下看卷（Lamplit Exam Review）——中国高中九科试卷深度会诊、原卷批注、15 分钟复测与成长引导 Skill。坚持“先看见你做对的那一步，再一起走下一步”，以四级证据与盲审复核杜绝凭空想象，以锚定证据的情感共鸣照顾学生情绪，支持单模型自动模拟五角色子代理与多模型协同，并可输出出版级横版 PDF 讲评与《致少年的一封信》。不代替官方阅卷，不预测排名或录取，不做医疗心理诊断。
+description: 灯下看卷（Lamplit Exam Review）——中国高中九科试卷深度会诊、原卷批注、15 分钟复测、基于已有试卷的多周期备考规划（周计划/月计划/月末计划/期中计划/期末冲刺计划）、独立全科四态知识图谱与成长引导 Skill。坚持“先看见你做对的那一步，再一起走下一步”，以四级证据与盲审复核杜绝凭空想象，以锚定证据的情感共鸣照顾学生情绪，支持单模型自动模拟五角色子代理与多模型协同，并可输出出版级横版 PDF 讲评、冲刺手册与每次必留的《致学生的一封信》。不代替官方阅卷，不预测排名或录取，不做医疗心理诊断。
 ---
 
 # 灯下看卷 · Lamplit Exam Review
@@ -46,7 +46,7 @@ description: 灯下看卷（Lamplit Exam Review）——中国高中九科试卷
 1. **收卷、纠偏与不可逆脱敏** → 读 [01-evidence-and-ethics.md](references/01-evidence-and-ethics.md)；百页混卷跑 `scripts/pdf_strip_index.py`，批量旋转与像素级擦除隐私跑 `scripts/extract_and_redact.py`。
 2. **分包盲解与四级证据建账** → 调 `02` 与 `03` 独立只看 `T` 求解封存；再由 `02` 依次看 `W0`、`W+`、`K` 建证据表，**先找做对的那一步，再定首次可证断点**。
 3. **五工序诊断与学科语义会诊** → 按当前科目按需加载 [03-subject-rubrics-9.md](references/03-subject-rubrics-9.md) 与 [06-five-stage-subtraction.md](references/06-five-stage-subtraction.md)，区分真实缺口、识别失误、输出断层与限时崩盘。
-4. **减法行动与理性选科（按需）** → 由 `04` 给出“今晚少做什么、换成什么、何时停”的减法方案（绝不叠加整本抄错题）；仅当用户咨询选科时加载 [04-gaokao-selection.md](references/04-gaokao-selection.md) 执行两步协议。
+4. **减法行动、多周期考前规划与理性选科（按需）** → 由 `04` 给出“今晚少做什么、换成什么、何时停”的减法方案（绝不叠加整本抄错题）；当需要制定**周计划、月计划/月末计划、期中/期末冲刺计划**或绘制**独立全科四态知识图谱**时，加载 [08-exam-driven-planning-and-atlas.md](references/08-exam-driven-planning-and-atlas.md) 严格按「内圈已证缺口 / 无卡待测 / 外圈新授零证据区 / 战略暂缓」排程；仅当用户咨询选科时加载 [04-gaokao-selection.md](references/04-gaokao-selection.md) 执行两步协议。
 5. **有温度的分版成稿与出版验收** → 加载 [05-empathy-and-family.md](references/05-empathy-and-family.md)，由 `01` 执笔学生短笺/书信与家长可说出口的一句话；**每一次阶段复盘、月考诊断或考前冲刺计划，都必须保留一封写给学生本人的、锚定证据的《致学生的一封信》（多科计划另附学科卷尾微寄语）**；需输出 PDF 时按 [07-editorial-publishing.md](references/07-editorial-publishing.md) 与 `scripts/render_and_qa_pdf.py` 生成 `1090×750pt` 横版 PDF 并逐页 144 dpi 验收；学生版与复测答案卡严格分离。
 6. **15 分钟换数复测与结论回写** → 使用 `templates/retest_card.md` 出一道同构题与一道变条件反例题；若学生独立通过或补来新证据，立即回写证据表并撤回过时建议。
 
@@ -61,4 +61,5 @@ description: 灯下看卷（Lamplit Exam Review）——中国高中九科试卷
 - 无鸡汤共情表达协议、书信骨架与危机转介：[references/05-empathy-and-family.md](references/05-empathy-and-family.md)
 - 五工序、三层减法作息与 15 分钟复测：[references/06-five-stage-subtraction.md](references/06-five-stage-subtraction.md)
 - 十册横版出版母版与质检清单：[references/07-editorial-publishing.md](references/07-editorial-publishing.md)
+- 基于已有试卷的多周期考试规划（周/月/月末/期中/期末冲刺）与独立全科知识图谱：[references/08-exam-driven-planning-and-atlas.md](references/08-exam-driven-planning-and-atlas.md)
 - 开源/外发前隐私拦截工具：`scripts/privacy_audit.py`
