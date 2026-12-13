@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 760" role="img" aria-labelledby="name desc">
+  <title id="name">从收卷到复测 · 六步与五个角色</title>
+  <desc id="desc">上排向右，下排向左。两份盲解互不读稿。验收未过，或复测带来新证据，都回到第二步。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#155E59"/></marker>
+    <marker id="back" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#945A12"/></marker>
+    <style>
+      text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#19334A}
+      .step{font-size:34px;font-weight:700}.role{font-size:22px}.num{font:bold 23px Georgia,serif;fill:#FFFAF0;text-anchor:middle}
+      .line{fill:none;stroke:#155E59;stroke-width:4;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1440" height="760" fill="#FFFAF0"/>
+  <path fill="#155E59" d="M63 70 83 40h32l20 30z"/><path d="M88 76q11 21 22 0" fill="#E9A33B"/>
+  <text x="155" y="79" font-size="40" font-weight="700">一份卷，六步复盘</text>
+  <g transform="translate(880 33)">
+    <rect width="496" height="64" rx="32" fill="#E1EEE5"/>
+    <path d="M32 20h12v24H32zm26 0h12v24H58zM51 13v38" fill="none" stroke="#155E59" stroke-width="3"/>
+    <text x="89" y="41" font-size="24" font-weight="bold">盲审时，02 与 03 互不读稿</text>
+  </g>
+  <g class="line">
+    <path d="M455 212h66"/><path d="M916 212h66"/><path d="M1183 305v92"/>
+    <path d="M985 493h-66"/><path d="M524 493h-66"/>
+    <path d="M256 403C256 323 570 390 607 300"/>
+  </g>
+  <path d="M832 402V303" stroke="#945A12" stroke-dasharray="9 7" stroke-width="4" marker-end="url(#back)"/>
+  <text x="283" y="331" font-size="21" style="fill:#155E59">带着新证据，再核一次</text>
+  <text x="857" y="359" font-size="21" style="fill:#84500F">验收未过，退回核证</text>
+  <g transform="translate(64 128)">
+    <rect width="388" height="166" y="6" rx="22" fill="#E7E4D5"/>
+    <rect width="388" height="166" rx="22" fill="white" stroke="#C9D9D1" stroke-width="2"/>
+    <circle cx="53" cy="51" r="25" fill="#155E59"/><text class="num" x="53" y="59">01</text>
+    <text x="97" y="63" class="step">收卷脱敏</text>
+    <path transform="translate(332 52)" stroke="#155E59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M-17-20h24l11 11v29h-35zM7-20v12h11M-9 1H9M-9 10H4"/>
+    <path stroke="#E9A33B" stroke-width="4" d="M33 99h35"/>
+    <text x="32" y="137" class="role">01 协调本地复核</text>
+  </g>
+  <g transform="translate(526 128)">
+    <rect width="388" height="166" y="6" rx="22" fill="#E7E4D5"/>
+    <rect width="388" height="166" rx="22" fill="white" stroke="#C9D9D1" stroke-width="2"/>
+    <circle cx="53" cy="51" r="25" fill="#155E59"/><text class="num" x="53" y="59">02</text>
+    <text x="97" y="63" class="step">盲解核证</text>
+    <path transform="translate(332 52)" stroke="#155E59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M-20-14h13v29h-13zM7-14h13v29H7zM0-22v44"/>
+    <path stroke="#E9A33B" stroke-width="4" d="M33 99h35"/>
+    <text x="32" y="137" class="role">02 与 03 分开解</text>
+  </g>
+  <g transform="translate(988 128)">
+    <rect width="388" height="166" y="6" rx="22" fill="#E7E4D5"/>
+    <rect width="388" height="166" rx="22" fill="white" stroke="#C9D9D1" stroke-width="2"/>
+    <circle cx="53" cy="51" r="25" fill="#155E59"/><text class="num" x="53" y="59">03</text>
+    <text x="97" y="63" class="step">反例定位</text>
+    <path transform="translate(332 52)" stroke="#155E59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M11 11l11 11M14-3a17 17 0 1 1-34 0 17 17 0 0 1 34 0M-10-3h14"/>
+    <path stroke="#E9A33B" stroke-width="4" d="M33 99h35"/>
+    <text x="32" y="137" class="role">02 质疑 03</text>
+  </g>
+  <g transform="translate(988 406)">
+    <rect width="388" height="166" y="6" rx="22" fill="#E7E4D5"/>
+    <rect width="388" height="166" rx="22" fill="white" stroke="#C9D9D1" stroke-width="2"/>
+    <circle cx="53" cy="51" r="25" fill="#155E59"/><text class="num" x="53" y="59">04</text>
+    <text x="97" y="63" class="step">减负行动</text>
+    <path transform="translate(332 52)" stroke="#155E59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M-21 9q13-11 25-4 12-8 18-4-17 22-28 17l-15-3M-11-12h22"/>
+    <path stroke="#E9A33B" stroke-width="4" d="M33 99h35"/>
+    <text x="32" y="137" class="role">03 与 04 拟案</text>
+  </g>
+  <g transform="translate(526 406)">
+    <rect width="388" height="166" y="6" rx="22" fill="#E7E4D5"/>
+    <rect width="388" height="166" rx="22" fill="white" stroke="#C9D9D1" stroke-width="2"/>
+    <circle cx="53" cy="51" r="25" fill="#155E59"/><text class="num" x="53" y="59">05</text>
+    <text x="97" y="63" class="step">分版验收</text>
+    <path transform="translate(332 52)" stroke="#155E59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M-20-18h30v8M-20-18v30h9M-11-9h31v29h-31zM-4 5l6 6 11-12"/>
+    <path stroke="#E9A33B" stroke-width="4" d="M33 99h35"/>
+    <text x="32" y="137" class="role">01 写信 · 02 终审 · 05 交付</text>
+  </g>
+  <g transform="translate(64 406)">
+    <rect width="388" height="166" y="6" rx="22" fill="#E7E4D5"/>
+    <rect width="388" height="166" rx="22" fill="white" stroke="#C9D9D1" stroke-width="2"/>
+    <circle cx="53" cy="51" r="25" fill="#155E59"/><text class="num" x="53" y="59">06</text>
+    <text x="97" y="63" class="step">换题复测</text>
+    <path transform="translate(332 52)" stroke="#155E59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" fill="none" d="M-18-4A18 18 0 0 1 14-11l4 6m0-12v12H6M18 5a18 18 0 0 1-32 6l-4-6m0 12V5h12"/>
+    <path stroke="#E9A33B" stroke-width="4" d="M33 99h35"/>
+    <text x="32" y="137" class="role">03 出题 · 02 核验</text>
+  </g>
+  <path d="M64 617h1312v104H64z" fill="#19334A"/>
+  <g transform="translate(100 678)"><text style="fill:#F8C569" font-size="24" font-weight="700">01</text><text x="48" font-size="25" style="fill:#FFFAF0">主控班主任</text></g>
+  <g transform="translate(363 678)"><text style="fill:#F8C569" font-size="24" font-weight="700">02</text><text x="48" font-size="25" style="fill:#FFFAF0">证据审计员</text></g>
+  <g transform="translate(626 678)"><text style="fill:#F8C569" font-size="24" font-weight="700">03</text><text x="48" font-size="25" style="fill:#FFFAF0">学科教研</text></g>
+  <g transform="translate(889 678)"><text style="fill:#F8C569" font-size="24" font-weight="700">04</text><text x="48" font-size="25" style="fill:#FFFAF0">方法教练</text></g>
+  <g transform="translate(1152 678)"><text style="fill:#F8C569" font-size="24" font-weight="700">05</text><text x="48" font-size="25" style="fill:#FFFAF0">出版编辑</text></g>
+</svg>

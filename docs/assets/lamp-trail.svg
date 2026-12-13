@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 360" role="img" aria-labelledby="name desc">
+  <title id="name">灯下看卷 · 山径与纸上的一笔</title>
+  <desc id="desc">晨色里的小路从两层低山间绕来，收在暖灯下摊开的练习纸上。今晚可以先停。</desc>
+  <defs>
+    <linearGradient id="dawn" x2="0" y2="1">
+      <stop stop-color="#FFFAF0"/><stop offset=".6" stop-color="#FFE6BB"/><stop offset="1" stop-color="#F9BD74"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#FFFED4"/><stop offset=".55" stop-color="#FFE7A3" stop-opacity=".9"/><stop offset="1" stop-color="#FFCF73" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade" x2=".8" y2="1">
+      <stop stop-color="#277A6E"/><stop offset="1" stop-color="#155E59"/>
+    </linearGradient>
+    <linearGradient id="page"><stop stop-color="#FFFAF0"/><stop offset=".46" stop-color="#FFF5D9"/><stop offset=".5" stop-color="#F1D8A1"/><stop offset=".56" stop-color="#FFFAF0"/></linearGradient>
+  </defs>
+  <path fill="url(#dawn)" d="M0 0h1440v360H0z"/>
+  <circle cx="357" cy="148" r="127" fill="url(#light)"/>
+  <circle cx="357" cy="148" r="65" fill="#FFFAF0"/>
+  <path fill="#FFFAF0" opacity=".77" d="M-5 74h99q35-34 79-3 39-6 77 8H-5M442 122q19-8 65-8 20-23 48-9 30-40 85-6 20-4 53 12l93 11z"/>
+  <g stroke="#155E59" fill="none" stroke-width="3" stroke-linecap="round">
+    <path d="M494 61q11-2 18 7 3-11 15-14m-72 27q8-1 13 5 4-8 11-9"/>
+  </g>
+  <path fill="#93B9A6" d="M0 122Q77 89 175 139T378 182Q490 150 566 166C668 192 742 94 851 139S979 210 1084 180 1281 96 1440 130V360H0Z"/>
+  <path fill="#4B8B7D" d="M0 184C130 136 210 216 310 210S438 177 574 204Q674 221 770 190T937 185Q1073 246 1220 169T1440 175V360H0Z"/>
+  <path fill="#155E59" d="M0 259Q222 190 460 238T879 244Q1182 180 1440 239V360H0Z"/>
+  <path fill="#19334A" d="M661 360Q739 275 912 252T1440 229V360Z"/>
+  <path fill="#E9A33B" d="M369 204C500 183 598 220 478 231S334 267 516 270 775 266 904 294L904 304C795 286 629 303 499 294 274 279 354 235 471 226S493 188 369 204Z"/>
+  <path d="M362 204C514 183 585 219 479 229S336 271 510 277 729 266 906 298" fill="none" stroke="#FFE19A" stroke-width="3"/>
+  <g fill="none" stroke="#93B9A6" stroke-width="3" stroke-linecap="round">
+    <path d="M51 288q80-32 195-28M125 289l65-12m354-49 49 6m-373 90q56-14 159-9"/>
+  </g>
+  <ellipse cx="1128" cy="222" rx="316" ry="215" fill="url(#light)"/>
+  <path fill="#FFE8A3" opacity=".58" d="m1099 95-215 176 373 25-51-217z"/>
+  <g stroke="#19334A" stroke-width="13" fill="none" stroke-linejoin="round">
+    <path d="m1298 249 40-165-162-40-15 34"/>
+    <path d="M1250 251q6-22 47-22t55 22z" fill="#155E59"/>
+    <circle cx="1338" cy="84" r="14" fill="#E9A33B" stroke-width="7"/>
+  </g>
+  <g transform="rotate(13 1156 85)">
+    <circle fill="#FFFAF0" cx="1156" cy="112" r="24"/>
+    <path d="M1085 106q36-53 50-53h42q15 1 50 53z" fill="url(#shade)"/>
+    <path d="M1084 106h144" stroke="#19334A" stroke-width="9" stroke-linecap="round"/>
+    <path d="M1140 50h31" stroke="#E9A33B" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <path fill="#112A3D" d="M838 322l95-95 253 19 94 77-203 24z"/>
+  <path fill="#E9A33B" d="m841 311 426-2 5 9-197 23-234-21z"/>
+  <path fill="url(#page)" d="M841 311l92-76q93-15 158 10 59-27 147-7l32 72q-118-7-195 24-100-31-234-23Z"/>
+  <path d="m1091 245-16 85" stroke="#D9BC82" stroke-width="2" fill="none"/>
+  <path d="M858 295Q900 304 958 286c-15-16 53-30 67-13 15 18-58 30-67 13q-4-8 14-13" fill="none" stroke="#E9A33B" stroke-width="5" stroke-linecap="round"/>
+</svg>

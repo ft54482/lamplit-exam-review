@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>灯下看卷 · 数学单题复盘</title>
+<style>
+  @page { size: 1090pt 750pt; margin: 0; }
+  :root {
+    --paper: #FFFAF0; --ink: #19334A; --teal: #155E59; --amber: #E9A33B;
+    --muted: #486259; --rule: #CEDBD1; --wash: #E7F0E7;
+    --font-body: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
+    --font-math: Georgia, "Times New Roman", serif;
+    --page-width: 1090pt; --page-height: 750pt; --margin: 52pt;
+    --chinese: #8B3848; --math: #27558C; --english: #634D91;
+    --physics: #126278; --chemistry: #79522C; --biology: #376441;
+    --politics: #823E69; --history: #824733; --geography: #155E59;
+    --summary: #19334A; --subject: var(--math);
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; color: var(--ink); font: 17pt/1.65 var(--font-body); }
+  .sheet {
+    width: var(--page-width); height: var(--page-height); padding: 40pt var(--margin);
+    background: var(--paper); break-after: page; print-color-adjust: exact;
+    display: flex; flex-direction: column;
+  }
+  .sheet:last-child { break-after: auto; }
+  /* 仅用于已经脱敏的空白占位。不得用 CSS 覆盖或隐藏原始材料。 */
+  .privacy-mask { display: inline-block; width: 6em; height: 1em; background: var(--ink); }
+  header, footer { display: flex; justify-content: space-between; color: var(--teal); font-size: 14pt; }
+  header b { color: var(--subject); border-left: 5pt solid currentColor; padding-left: 10pt; }
+  header { padding-bottom: 14pt; border-bottom: 1pt solid var(--rule); letter-spacing: 1pt; }
+  footer { margin-top: auto; border-top: 1pt solid var(--rule); padding-top: 14pt; }
+  h1 { font-size: 32pt; margin: 26pt 0 4pt; line-height: 1.35; }
+  h2 { font-size: 18pt; color: var(--teal); margin: 0 0 14pt; }
+  p { margin: 0; }
+  .math { font: italic 24pt/1.4 var(--font-math); }
+  .math, .equation { white-space: nowrap; }
+  sup, sub { line-height: 0; font-size: 65%; }
+  .spread { margin: 26pt 0; display: grid; grid-template-columns: 41% 1fr; gap: 26pt; }
+  article { background: white; padding: 24pt 28pt; border: 1pt solid var(--rule); border-radius: 12pt; }
+  .answer { display: flex; align-items: center; gap: 21pt; min-height: 50pt; border-top: 1pt solid var(--rule); }
+  .line { color: var(--muted); font-size: 13pt; }
+  .notes p + p { margin-top: 12pt; }
+  .notes strong { color: var(--teal); }
+  .action { padding: 17pt 25pt; background: var(--wash); border-left: 5pt solid var(--amber); }
+  .action strong { color: var(--teal); margin-right: 12pt; }
+</style>
+</head>
+<body>
+<section class="sheet">
+  <header><b>灯下看卷　 /　 02 数学</b><span>学生版 v1　 ·　 100% 原创合成示例</span></header>
+  <h1>先留下等号右边的零</h1>
+  <p>在实数范围解方程　<span class="math">x² = 4x</span></p>
+  <div class="spread">
+    <article>
+      <h2>你的首答</h2>
+      <div class="answer"><span class="line">01</span><span class="math">x² − 4x = 0</span></div>
+      <div class="answer"><span class="line">02</span>两边同除以 x</div>
+      <div class="answer"><span class="line">03</span><span class="math">x = 4</span></div>
+    </article>
+    <article class="notes">
+      <h2>沿着第一行再走一步</h2>
+      <p data-sid="A1"><strong>第一行值得留下。</strong>移项以后，左边可以提取公因式，写成 <span class="equation">x(x − 4) = 0。</span>〔P01·Q1〕</p>
+      <p data-sid="A2">第二行除以 x 时，漏掉了 x = 0。把它代回原式，<span class="equation">左右两边都等于 0。</span>〔P01·Q1〕</p>
+      <p>两个解分别是 <span class="math">x<sub>1</sub> = 0</span> 和 <span class="math">x<sub>2</sub> = 4</span>。</p>
+    </article>
+  </div>
+  <div class="action"><strong>今天可以先停。</strong>如果明天原本要抄一页，愿意换成一句自问吗？“除数可能等于零吗？”<br>
+    要是你在别处写过另一个解，请告诉我。我们一起看完那一步，再改这页批注。</div>
+  <footer><span>报告 01 / 01　 ·　 无评分卡，不估分</span><span>纠错时请标出原题 P01 · Q1 和对应行号</span></footer>
+</section>
+</body>
+</html>

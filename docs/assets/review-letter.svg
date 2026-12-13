@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="name desc">
+  <title id="name">一道题，一封短笺</title>
+  <desc id="desc">左页肯定移项并指出遗漏零解的位置，右页邀请学生做除法前先想想除数，也允许今天先合上书。</desc>
+  <defs>
+    <style>
+      text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans CJK SC",sans-serif;fill:#19334A}
+      .label{font-size:19px;fill:#155E59}.heading{font-size:34px;font-weight:700}
+      .math{font:italic 36px Georgia,"Times New Roman",serif}.body{font-size:23px}
+      .note{fill:#155E59;font-size:21px}.cite{font-size:18px;fill:#155E59}
+    </style>
+    <g id="paper">
+      <rect x="2" y="8" width="656" height="804" rx="9" fill="#CEC7AD"/>
+      <rect width="656" height="804" rx="9" fill="#FFFAF0"/>
+      <path d="M46 85h564M46 722h564" stroke="#C7CFC2" stroke-width="2"/>
+      <text class="label" x="610" y="56" text-anchor="end">100% 原创合成示例</text>
+      <text class="label" x="46" y="770">P01 · Q1</text>
+      <text x="610" y="770" font-size="19" text-anchor="end">无评分卡，不估分</text>
+    </g>
+  </defs>
+  <rect width="1440" height="900" fill="#E8E3D1"/>
+  <g transform="translate(48 44)">
+    <use href="#paper"/>
+    <text class="label" x="46" y="56">01　/　单题批注</text>
+    <text class="heading" x="46" y="154">在实数范围解方程</text>
+    <text class="math" x="49" y="222" style="font-size:48px">x² = 4x</text>
+    <text x="48" y="299" font-weight="700" font-size="21">模拟首答</text>
+    <path d="M48 321h560M48 425h560M48 530h560M48 635h560" stroke="#D9DCD0" stroke-width="1.5"/>
+    <g class="label"><text x="48" y="381">01</text><text x="48" y="487">02</text><text x="48" y="593">03</text></g>
+    <text x="98" y="385" class="math">x² − 4x = 0</text>
+    <text x="98" y="489" font-size="26">两边同除以 x</text>
+    <text x="98" y="597" class="math">x = 4</text>
+    <path d="M296 374h58" stroke="#155E59" stroke-width="3"/><circle cx="296" cy="374" r="5" fill="#155E59"/>
+    <g class="note"><text class="note" x="375" y="367" font-weight="bold">这一步值得留下</text>
+      <text class="note" x="375" y="399">左边可以提取公因式。</text></g>
+    <path d="M296 480h58" stroke="#E9A33B" stroke-width="4" stroke-dasharray="8 6"/>
+    <circle cx="296" cy="480" r="6" fill="#FFFAF0" stroke="#E9A33B" stroke-width="3"/>
+    <text x="375" y="472" font-size="21" font-weight="bold" style="fill:#854B0B">这里漏掉了一个解</text>
+    <text x="375" y="504" font-size="21">把 0 代回原式试试。</text>
+    <path d="M50 677h16m-8-8v16" stroke="#155E59" stroke-width="3"/>
+    <text x="84" y="685" class="note">我还想补充一步</text><path d="M250 686h358" stroke="#94AFA2" stroke-dasharray="3 5"/>
+  </g>
+  <g transform="translate(736 44)">
+    <use href="#paper"/>
+    <text class="label" x="46" y="56">02　/　给你的短笺</text>
+    <text class="heading" x="46" y="154">写给正在翻这一页的你</text>
+    <path fill="#155E59" d="M554 143l13-22h23l14 22z"/><path fill="#E9A33B" d="M571 148q8 16 16 0"/>
+    <g class="body">
+      <text x="46" y="224">第 1 题第一行，你把右边留成了 0。<tspan class="cite">〔P01·Q1〕</tspan></text>
+      <text x="46" y="267">这一行值得保留，左边已经可以试着</text>
+      <text x="46" y="310">提取公因式了。<tspan class="cite">〔P01·Q1〕</tspan></text>
+      <text x="46" y="378">第二行除以 x，原来能让等式成立的 0 就漏掉了。</text>
+      <text x="46" y="421"><tspan class="cite">〔P01·Q1〕</tspan>明天如果原本要抄一整页，愿意</text>
+      <text x="46" y="464">把它换成一个小动作吗？做除法前先问问自己，</text>
+      <text x="46" y="507" style="fill:#155E59;font-weight:700">除数可能等于零吗？</text>
+      <rect x="33" y="552" width="590" height="128" rx="12" fill="#E6EFE5"/>
+      <path d="M33 570v92" stroke="#E9A33B" stroke-width="5"/>
+      <text x="53" y="603"><tspan font-weight="bold">今天可以先合上书。</tspan>要是还有一步写在别处，</text>
+      <text x="53" y="646">也请告诉我，我想把那一步一起看完。</text>
+    </g>
+  </g>
+</svg>

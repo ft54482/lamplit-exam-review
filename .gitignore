@@ -1,0 +1,20 @@
+# Private local exam data (NEVER commit real student materials!)
+private/
+raw_scans/
+redacted/
+clean_pages/
+student_data/
+*.secret
+*.secret.*
+local_blocklist.*
+
+# Python & tooling
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+*.log
